@@ -1,0 +1,33 @@
+# ==== Build / CMake / CLion ====
+cmake-build-*/
+build/
+CMakeFiles/
+CMakeCache.txt
+compile_commands.json
+Makefile
+
+# CLion
+.idea/
+*.iml
+
+# ==== OGRE ====
+RTShaderCache/
+
+# ==== Binários ====
+*.exe
+*.out
+*.app
+*.dll
+*.so
+*.dylib
+
+# ==== Objetos ====
+*.o
+*.obj
+*.a
+*.lib
+
+# ==== Logs / temporários ====
+*.log
+*.tmp
+*.cache
